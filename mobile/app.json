@@ -1,12 +1,18 @@
 {
   "expo": {
     "name": "SpeedScraper",
-    "slug": "speedscraper",
+    "slug": "parsaas",
+    "owner": "parsa2343mtl",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "speedscraper",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
+    "extra": {
+      "eas": {
+        "projectId": "96af2486-4d74-4e99-92cd-7593906a4c80"
+      }
+    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.speedscraper.app",
