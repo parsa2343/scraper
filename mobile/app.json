@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "SpeedScraper",
+    "slug": "speedscraper",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "speedscraper",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.speedscraper.app",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.speedscraper.app",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#38bdf8",
+          "defaultChannel": "default"
+        }
+      ]
+    ]
+  }
+}
